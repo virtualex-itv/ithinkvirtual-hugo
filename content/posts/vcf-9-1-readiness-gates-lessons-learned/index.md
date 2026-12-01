@@ -9,6 +9,7 @@
   "featured_image": "readiness-gates-lessons-learned.png",
   "categories": [
     "Home Lab",
+    "Virtualization",
     "VMware Cloud Foundation"
   ],
   "tags": [
@@ -16,7 +17,8 @@
     "VMware",
     "Upgrade",
     "Lifecycle Management",
-    "homelab"
+    "homelab",
+    "Nested Virtualization"
   ],
   "years": [
     "2026"

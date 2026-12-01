@@ -11,7 +11,8 @@
   "featured_image": "/uploads/2017/03/VDP_BG.png",
   "categories": [
     "How-To's",
-    "Virtualization"
+    "Virtualization",
+    "vSphere"
   ],
   "tags": [
     "VDP",

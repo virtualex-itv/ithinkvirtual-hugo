@@ -11,7 +11,9 @@
   "featured_image": "/uploads/2020/01/2020-01-05_23-23-26.png",
   "categories": [
     "Home Lab",
-    "How-To's"
+    "How-To's",
+    "Virtualization",
+    "Aria"
   ],
   "tags": [
     "Nested Virtualization",

@@ -12,7 +12,8 @@
   "categories": [
     "Home Lab",
     "How-To's",
-    "Virtualization"
+    "Virtualization",
+    "NSX"
   ],
   "tags": [
     "homelab",

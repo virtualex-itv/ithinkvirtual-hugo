@@ -11,7 +11,8 @@
   "featured_image": "/uploads/2017/02/openvpn-as-banner.png",
   "categories": [
     "How-To's",
-    "Virtualization"
+    "Virtualization",
+    "vSphere"
   ],
   "tags": [
     "OpenVPN",

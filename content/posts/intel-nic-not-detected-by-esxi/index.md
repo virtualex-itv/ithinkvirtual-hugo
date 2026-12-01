@@ -11,7 +11,8 @@
   "featured_image": "/uploads/2016/03/2016-03-18_18-02-50.png",
   "categories": [
     "How-To's",
-    "Virtualization"
+    "Virtualization",
+    "vSphere"
   ],
   "tags": [
     "Troubleshooting",

@@ -11,7 +11,8 @@
   "featured_image": "/uploads/2016/08/VMFS5_USB.png",
   "categories": [
     "How-To's",
-    "Virtualization"
+    "Virtualization",
+    "vSphere"
   ],
   "tags": [
     "homelab",

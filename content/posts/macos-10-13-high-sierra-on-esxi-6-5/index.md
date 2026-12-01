@@ -11,7 +11,8 @@
   "featured_image": "/uploads/2017/12/0.jpg",
   "categories": [
     "How-To's",
-    "Virtualization"
+    "Virtualization",
+    "vSphere"
   ],
   "tags": [
     "macOS",

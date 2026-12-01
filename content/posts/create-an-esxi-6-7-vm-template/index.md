@@ -11,7 +11,8 @@
   "featured_image": "/uploads/2019/01/2019-01-21_16-14-09.png",
   "categories": [
     "How-To's",
-    "Virtualization"
+    "Virtualization",
+    "vSphere"
   ],
   "tags": [
     "homelab",

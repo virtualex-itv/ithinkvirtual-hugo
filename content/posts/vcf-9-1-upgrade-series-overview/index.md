@@ -10,6 +10,7 @@
   "categories": [
     "Home Lab",
     "How-To's",
+    "Virtualization",
     "VMware Cloud Foundation"
   ],
   "tags": [
@@ -21,7 +22,8 @@
     "SDDC Manager",
     "VCF Operations",
     "Upgrade",
-    "homelab"
+    "homelab",
+    "Nested Virtualization"
   ],
   "years": [
     "2026"

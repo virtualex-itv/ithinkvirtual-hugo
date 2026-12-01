@@ -10,6 +10,7 @@
   "categories": [
     "Home Lab",
     "How-To's",
+    "Virtualization",
     "VMware Cloud Foundation"
   ],
   "tags": [
@@ -20,7 +21,8 @@
     "vCenter",
     "VCF Operations",
     "Upgrade",
-    "homelab"
+    "homelab",
+    "Nested Virtualization"
   ],
   "years": [
     "2026"

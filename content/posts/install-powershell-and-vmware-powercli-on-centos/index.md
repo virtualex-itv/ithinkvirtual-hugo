@@ -11,7 +11,8 @@
   "featured_image": "/uploads/2018/03/CentOS_PCLI_BG.png",
   "categories": [
     "How-To's",
-    "Virtualization"
+    "Virtualization",
+    "vSphere"
   ],
   "tags": [
     "CentOS",

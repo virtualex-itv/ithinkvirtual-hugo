@@ -10,6 +10,7 @@
   "categories": [
     "Home Lab",
     "How-To's",
+    "Virtualization",
     "VMware Cloud Foundation"
   ],
   "tags": [
@@ -17,7 +18,8 @@
     "VMware",
     "Patching",
     "Lifecycle Management",
-    "homelab"
+    "homelab",
+    "Nested Virtualization"
   ],
   "years": [
     "2026"
